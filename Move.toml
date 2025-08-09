@@ -1,0 +1,15 @@
+[package]
+name = "transfer"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="5fefa190e24627b5343482235729e356cadfd4b947578653224cc110f382f1cc"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
